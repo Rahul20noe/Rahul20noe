@@ -1,0 +1,53 @@
+<h1 align="center">Hi 👋, I'm Rahul</h1>
+<h3 align="center">💻 C++ Developer | 🌐 Web Developer | 🚀 Tech Enthusiast</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rahul20noe&label=Profile%20views&color=0e75b6&style=flat" alt="Rahul20noe" />
+</p>
+
+---
+
+### 🧑‍💻 About Me
+
+💻 I enjoy building projects and learning new technologies.
+📚 Currently improving my skills in Web Development and Problem Solving.
+⚡ I like turning ideas into real-world applications and experimenting with new tools.
+🌱 Always learning, always building.
+
+---
+
+### 🚀 Languages & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,c,html,css,js,git,github,vscode" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Rahul20noe&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul20noe&theme=tokyonight" />
+</p>
+
+---
+
+### <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahul20noe&theme=tokyonight"/> <br>
+
+Day wise contributions
+![snake gif](https://github.com/Rahul20noe/Rahul20noe/blob/output/github-snake-dark.svg)
+
+---
+
+### 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/Rahul20noe
+* 📧 Email: rkbishnoi2956@gmail.com
+
+---
+
+⭐ **"Code. Learn. Build. Repeat."**
